@@ -167,7 +167,7 @@ a:hover{color:#0d9488}
 .ftr nav{display:flex;flex-wrap:wrap;gap:22px;font-weight:700;font-size:15px}
 .ftr nav a{color:#e2e8f0}.ftr nav a:hover{color:#5eead4}
 .ftr-c{border-top:1px solid #1e293b}
-.ftr-c .wrap{padding-top:18px;padding-bottom:22px;font-size:13px;color:#64748b;font-weight:600}
+.ftr-c .wrap{display:block;padding-top:18px;padding-bottom:22px;font-size:13px;color:#64748b;font-weight:600}
 
 @media (max-width:1180px){
 .navlinks{display:none}
@@ -204,3 +204,7 @@ a:hover{color:#0d9488}
 .stat{padding:16px}
 .stat .n{font-size:30px}
 }
+
+/* Duyurular sekmesi: yeni duyuru noktası */
+a[data-dy]{position:relative}
+.dy-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#dc2626;margin-left:6px;vertical-align:2px;box-shadow:0 0 0 2px #fafaf7}
